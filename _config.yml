@@ -1,0 +1,7 @@
+# The public pages of the app: support (index.md) and the privacy policy (privacy.md).
+# GitHub Pages builds this folder with Jekyll as it is; there is no build step.
+title: Talkalog
+markdown: kramdown
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
